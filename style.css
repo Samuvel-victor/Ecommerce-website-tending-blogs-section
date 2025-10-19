@@ -1,0 +1,32 @@
+@import url('https://fonts.googleapis.com/css2?family=Roboto:wght@400;700&display=swap');
+
+a.read-more {
+    color: #ff9f00;
+    font-weight: bold;
+    text-decoration: none;
+}
+
+.main-heading {
+    color: #183b56;
+    font-weight: bold;
+    font-size: 32px;
+    font-family: 'Roboto', sans-serif;
+}
+
+.sub-text {
+    color: #959ead;
+    font-size: 16px;
+}
+
+.blog-title {
+    color: #183b56;
+    font-weight: bold;
+    font-size: 22px;
+    font-family: 'Roboto', sans-serif;
+}
+
+.description {
+    color: #959ead;
+    font-size: 16px;
+    font-family: 'Roboto', sans-serif;
+}
